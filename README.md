@@ -67,7 +67,7 @@ The global payroll software market is estimated at **$32.8 billion in 2026**, pr
 
 ## Open-Source GitHub Projects
 
-| Project | ⭐ Stars | License | Description |
+| Project | ⭐ GitHub_Stars | License | Description |
 |---------|---------|---------|-------------|
 | **[Frappe HR](https://github.com/frappe/hrms)** | <a href="https://github.com/frappe/hrms/stargazers"><img src="https://img.shields.io/github/stars/frappe/hrms?style=social&color=white" alt="Stars"></a> | GPL-3.0 | Open-source HR and payroll platform rated **best for comprehensive payroll management** in 2026 comparisons. Supports **multi-currency payroll**, additional salary management (bonuses, incentives, arrears, temporary deductions), performance management, and attendance tracking. Connected accounting entries help finance reconcile salary expenses without manual exports. **Self-hosted free; managed cloud from $5/month for a single site**. |
 | **[Horilla](https://github.com/horilla/horilla-hr)** | <a href="https://github.com/horilla/horilla-hr/stargazers"><img src="https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white" alt="Stars"></a> | LGPL-2.1 | Open-source HRMS rated **best for unified HR platform**. Covers payroll alongside recruitment, attendance, leave, and performance. **MIT-licensed source code** gives developers room to modify payroll calculations, create company-specific reports, or build integrations. Self-hosted or managed cloud. |
